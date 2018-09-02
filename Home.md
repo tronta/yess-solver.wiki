@@ -9,14 +9,23 @@ Internally the fields is turned to the left and the fields are numbered in the f
 
 An example solution output looks like this:
 `B,B,B,K,K,I,I,I,F,F,
+
 G,B,B,K,K,I,L,I,F,
+
 G,J,J,J,J,L,L,L,
+
 G,G,G,A,A,A,L,
+
 E,C,C,A,H,H,
+
 E,E,C,H,H,
+
 D,E,C,H,
+
 D,E,C,
+
 D,D,
+
 D,`
 
 The different pieces are associated with a letter.
