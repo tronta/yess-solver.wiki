@@ -21,3 +21,5 @@ D,D,
 D,
 ```
 The different pieces are associated with a letter.
+
+A list a the first results can be found [here](https://github.com/tronta/yess-solver/blob/master/doc/Yes_Solutions.txt).
